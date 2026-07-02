@@ -1,0 +1,33 @@
+Doctor: Good morning. What brings you here today?
+
+Patient: I've had fever and cough for the last three days.
+
+Doctor: Is the cough dry or with sputum?
+
+Patient: Dry cough.
+
+Doctor: Any breathing difficulty?
+
+Patient: No.
+
+Doctor: Do you have any medical conditions?
+
+Patient: I have hypertension.
+
+Doctor: Are you taking any medicines?
+
+Patient: Yes, Amlodipine 5 mg once daily.
+
+Doctor: Any allergies?
+
+Patient: I'm allergic to penicillin.
+
+Doctor: It appears to be a viral upper respiratory infection.
+
+Doctor: I'll prescribe Paracetamol 500 mg every 6 hours for 5 days.
+
+Doctor: Drink plenty of fluids and take adequate rest.
+
+Doctor: Get a Complete Blood Count (CBC) done.
+
+Doctor: Follow up after five days if symptoms persist.

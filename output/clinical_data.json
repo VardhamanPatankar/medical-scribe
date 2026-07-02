@@ -1,0 +1,51 @@
+{
+    "chief_complaint": "fever and cough",
+    "symptoms": [
+        {
+            "name": "cough",
+            "duration": "3 days",
+            "source": "explicit"
+        },
+        {
+            "name": "fever",
+            "duration": "3 days",
+            "source": "explicit"
+        }
+    ],
+    "past_medical_history": [
+        ""
+    ],
+    "medications": [
+        {
+            "name": "Amlodipine",
+            "dosage": "5 mg",
+            "frequency": "once daily",
+            "duration": "",
+            "source": "explicit"
+        },
+        {
+            "name": "Paracetamol",
+            "dosage": "500 mg",
+            "frequency": "every 6 hours",
+            "duration": "5 days",
+            "source": "explicit"
+        }
+    ],
+    "allergies": [
+        "penicillin"
+    ],
+    "investigations": [
+        {
+            "name": "Complete Blood Count (CBC)",
+            "source": "explicit"
+        }
+    ],
+    "diagnosis": {
+        "value": "viral upper respiratory infection",
+        "source": "explicit"
+    },
+    "lifestyle_advice": [
+        ""
+    ],
+    "follow_up": "after five days if symptoms persist."
+}
